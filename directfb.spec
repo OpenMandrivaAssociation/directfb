@@ -27,10 +27,10 @@
 Summary:	Hardware graphics acceleration library
 Name:		directfb
 Version:	1.7.7
-Release:	7
+Release:	8
 License:	LGPLv2+
 Group:		System/Libraries
-URL:		https://www.directfb.org/
+URL:		https://github.com/deniskropp/DirectFB
 # Do not use source archive from github because it lack of flux and almost no one packge it. Use tarball instead.
 # Looks like directfb website is no longer owned by original developers, so use latest tarball from other safe place sources.buildroot.net
 #Source0:	https://github.com/deniskropp/DirectFB/archive/DIRECTFB_%{oversion}/%{oname}-DIRECTFB_%{oversion}.tar.gz
